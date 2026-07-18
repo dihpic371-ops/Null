@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://api.cipher.pink/l/demo-a93a.lua", true))()
+loadstring(game:HttpGet("https://api.cipher.pink/l/untitled-0a70.lua", true))()
